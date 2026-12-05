@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "UtilityKit · Converters & Calculators",
+  "short_name": "UtilityKit",
+  "description": "Free converters and calculators for maths, science, finance, engineering, health and everyday life. Works fully offline. No sign-up, no tracking.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f6f7fb",
+  "theme_color": "#2457d6",
+  "categories": ["education", "finance", "productivity", "utilities"],
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Unit converters", "short_name": "Units", "url": "./#/c/units", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "EMI calculator", "short_name": "EMI", "url": "./#/t/emi-calculator", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mathematics", "short_name": "Maths", "url": "./#/c/math", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "All tools A–Z", "short_name": "A–Z", "url": "./#/all", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "assets/screenshot-wide.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "UtilityKit home on desktop" },
+    { "src": "assets/screenshot-narrow.png", "sizes": "412x915", "type": "image/png", "form_factor": "narrow", "label": "EMI calculator on a phone" }
+  ]
+}

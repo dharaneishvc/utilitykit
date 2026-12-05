@@ -1,0 +1,38 @@
+{
+  "name": "utilitykit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fully static, offline-ready converters and calculators. No backend, no tracking.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Dharaneish V C (https://dharaneishvc.github.io/portfolio/)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dharaneishvc/utilitykit.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "lint": "eslint .",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test \"tests/unit/**/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage \"tests/unit/**/*.test.js\"",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "check": "npm run lint && npm run test:unit",
+    "gen": "node scripts/gen.mjs",
+    "build": "node scripts/pages.mjs",
+    "assets": "node scripts/assets.mjs",
+    "stats": "node scripts/stats.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0"
+  }
+}

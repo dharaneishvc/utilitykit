@@ -1,0 +1,4 @@
+# Preserve line endings exactly as stored in the repository.
+* -text
+*.png binary
+*.ico binary

@@ -1,0 +1,102 @@
+// Educational psychology theories: Theorist | Theory | Stages or key ideas | Age or level. Static data, simplified from standard textbooks.
+
+const ALL = 'All ages';
+const group = (who, theory, list) => list.map(([idea, age = ALL]) => [who, theory, idea, age]);
+
+export const THEORY_HEAD = ['Theorist', 'Theory', 'Stages or key ideas', 'Age or level'];
+
+export const THEORY_ROWS = [
+  ...group('Jean Piaget', 'Cognitive development: stages', [
+    ['Sensorimotor stage: the child learns through senses and actions; object permanence and goal-directed behaviour appear', 'Birth to about 2 years'],
+    ['Sensorimotor sub-stages: reflexes; primary circular reactions; secondary circular reactions; coordination of secondary schemes; tertiary circular reactions; mental combinations', 'About 0–1, 1–4, 4–8, 8–12, 12–18 and 18–24 months'],
+    ['Preoperational stage: symbolic thought through language and pretend play; egocentrism, animism and centration; cannot yet conserve', 'About 2 to 7 years'],
+    ['Concrete operational stage: logical thinking about real objects; conservation, reversibility, classification and seriation', 'About 7 to 11 years'],
+    ['Formal operational stage: abstract and hypothetical-deductive reasoning; systematic testing of ideas', 'About 11 years and above'],
+  ]),
+  ...group('Jean Piaget', 'Cognitive development: key terms', [
+    ['Schema: an organised pattern of thought or action used to understand the world; schemas grow and change with experience'],
+    ['Assimilation: fitting new information into an existing schema, such as calling every four-legged animal a dog'],
+    ['Accommodation: changing a schema, or making a new one, because new information does not fit'],
+    ['Equilibration: restoring the balance between assimilation and accommodation; the imbalance (disequilibrium) drives learning'],
+    ['Adaptation and organisation: adaptation is adjusting to the environment through assimilation and accommodation; organisation links simple schemes into complex systems'],
+    ['Object permanence: knowing that things still exist when they cannot be seen', 'Sensorimotor stage, from about 8 months'],
+    ['Egocentrism: difficulty seeing a situation from another person’s viewpoint (the three-mountain task)', 'Preoperational stage'],
+    ['Centration and animism: attending to only one feature of a situation; treating non-living things as alive', 'Preoperational stage'],
+    ['Reversibility and decentration: mentally undoing an action; attending to several features at once', 'Concrete operational stage'],
+    ['Conservation: quantity stays the same when only its appearance changes; number, mass, weight and volume are usually grasped in that order', 'Concrete operational stage'],
+  ]),
+  ...group('Erik Erikson', 'Psychosocial development', [
+    ['Trust vs mistrust: reliable, warm care builds trust; virtue: hope', 'Infancy, birth to about 1 year'],
+    ['Autonomy vs shame and doubt: independence in eating, toileting and choices builds autonomy; virtue: will', 'Toddler, about 1 to 3 years'],
+    ['Initiative vs guilt: planning and starting activities builds initiative; virtue: purpose', 'Preschool, about 3 to 6 years'],
+    ['Industry vs inferiority: mastering skills at school and home builds industry; virtue: competence', 'School age, about 6 to 12 years'],
+    ['Identity vs role confusion: exploring roles and values to form a sense of self; virtue: fidelity', 'Adolescence, about 12 to 18 years'],
+    ['Intimacy vs isolation: forming close, committed relationships; virtue: love', 'Young adulthood, about 18 to 40 years'],
+    ['Generativity vs stagnation: contributing to family, work and the next generation; virtue: care', 'Middle adulthood, about 40 to 65 years'],
+    ['Integrity vs despair: looking back on life with acceptance or regret; virtue: wisdom', 'Late adulthood, about 65 years and above'],
+    ['Eight crises across the whole life span; each stage builds on the earlier ones, and a healthy balance, not total success, is the aim', 'Birth to old age'],
+  ]),
+  ...group('Lawrence Kohlberg', 'Moral development', [
+    ['Stage 1, obedience and punishment orientation: right is obeying authority to avoid punishment', 'Pre-conventional level: childhood, to about 9 years'],
+    ['Stage 2, self-interest orientation: right is what meets one’s own needs, with fair exchange (“you scratch my back”)', 'Pre-conventional level: childhood, to about 9 years'],
+    ['Stage 3, interpersonal accord (good boy–nice girl): right is what earns approval and keeps relationships; good intentions matter', 'Conventional level: from about 10 years; adolescents and many adults'],
+    ['Stage 4, authority and social order (law and order): right is doing one’s duty and obeying rules to keep society working', 'Conventional level: from about 10 years; adolescents and many adults'],
+    ['Stage 5, social contract: laws are agreements that can be changed for the greatest good; individual rights are valued', 'Post-conventional level: late adolescence or adulthood; few people reach it'],
+    ['Stage 6, universal ethical principles: right is guided by self-chosen principles of justice and human dignity, even against the law', 'Post-conventional level: late adolescence or adulthood; few people reach it'],
+    ['Method: moral dilemmas such as the Heinz dilemma; the reasoning given, not the decision, fixes the stage'],
+    ['Sequence: the stages come in a fixed order and none can be skipped; understanding of earlier stages is kept'],
+  ]),
+  ...group('Lev Vygotsky', 'Sociocultural theory', [
+    ['Zone of proximal development (ZPD): the gap between what a learner can do alone and what he or she can do with help'],
+    ['Scaffolding: temporary support from a teacher or peer, matched to the learner and withdrawn as skill grows (the term comes from Wood, Bruner and Ross)'],
+    ['More knowledgeable other (MKO): anyone who knows more about a task than the learner, such as a teacher, parent, peer or computer program'],
+    ['Social origin of thinking: a mental function appears first between people and only later inside the child'],
+    ['Private speech: children talk aloud to guide their own actions; it later turns silent as inner speech', 'Preschool to early school years'],
+    ['Cultural tools and mediation: thinking is shaped by tools such as language, counting systems and writing; language is the most important'],
+    ['Internalisation: skills first used with others are taken in and become the learner’s own mental functions'],
+    ['Play: make-believe play creates a zone of proximal development; in play a child acts above his or her usual level', 'Preschool years'],
+    ['Compared with Piaget: development depends on social interaction and language, learning leads development, and there are no fixed universal stages'],
+  ]),
+  ...group('Jerome Bruner', 'Modes of representation', [
+    ['Enactive mode: knowing through action and movement, such as tying a knot or riding a bicycle', 'Earliest mode, from infancy'],
+    ['Iconic mode: knowing through images, pictures and diagrams', 'From early childhood'],
+    ['Symbolic mode: knowing through language, numbers and other symbols; abstract and flexible', 'From about 7 years'],
+    ['The modes build on one another but do not replace one another; adults use all three, and a new topic is best met in the order enactive, iconic, symbolic'],
+  ]),
+  ...group('Jerome Bruner', 'Constructivist theory of instruction', [
+    ['Spiral curriculum: key ideas are met again and again at increasing depth, building on earlier learning'],
+    ['Discovery learning: learners find principles for themselves by exploring and questioning, with guidance from the teacher'],
+    ['Readiness: any subject can be taught in an intellectually honest form to a child at any stage of development'],
+    ['Structure of a subject: teaching its basic ideas and structure makes learning meaningful and easier to transfer'],
+    ['Theory of instruction (1966) covers four things: predisposition to learn, structure of knowledge, effective sequence of presentation, and the form and pacing of rewards and punishments'],
+  ]),
+  ...group('Benjamin Bloom', 'Taxonomy and mastery learning', [
+    ['Taxonomy of educational objectives: three domains, cognitive (Bloom and others, 1956), affective (Krathwohl, Bloom and Masia, 1964) and psychomotor (Simpson and others)', 'Objectives at any level'],
+    ['Cognitive domain, revised by Anderson and Krathwohl (2001): remember, understand, apply, analyse, evaluate, create', 'Lower to higher-order thinking'],
+    ['Mastery learning: most learners can master a unit given enough time and suitable help; teach, test formatively, then correct or enrich', 'School and college'],
+    ['Two-sigma problem: learners tutored one to one with mastery learning scored about two standard deviations above a conventional class', 'School students'],
+  ]),
+  ...group('Abraham Maslow', 'Hierarchy of needs', [
+    ['Physiological needs: food, water, air, sleep, shelter and warmth', 'Level 1, the base'],
+    ['Safety needs: security, order, stability, health and freedom from fear', 'Level 2'],
+    ['Love and belonging needs: friendship, family, affection and being part of a group', 'Level 3'],
+    ['Esteem needs: self-respect, achievement, recognition and the respect of others', 'Level 4'],
+    ['Self-actualisation: becoming all that one can be; realising one’s potential through creativity, problem solving and growth', 'Level 5, the top'],
+    ['Deficiency and growth needs: the first four levels are deficiency needs; self-actualisation is a growth (being) need', 'Levels 1–4 and level 5'],
+    ['Prepotency: a lower need must be reasonably met before the next one becomes the main motivator, though the order is not rigid'],
+    ['Later additions (from 1970): cognitive needs (to know and understand) and aesthetic needs (beauty, order), with self-transcendence above self-actualisation', 'Extended model'],
+    ['Teaching link: a hungry, tired, frightened or unaccepted child learns poorly, so basic needs come before academic demands', 'Classroom'],
+  ]),
+  ...group('Howard Gardner', 'Multiple intelligences', [
+    ['Core idea: intelligence is plural, a set of relatively independent abilities rather than one general ability, and each person has a different profile (Frames of Mind, 1983)'],
+    ['Linguistic intelligence: sensitivity to the sounds, meanings and uses of words; writers, poets and lawyers'],
+    ['Logical-mathematical intelligence: reasoning with numbers, patterns and logic; scientists and mathematicians'],
+    ['Spatial intelligence: forming and using mental pictures of space; architects, sailors and artists'],
+    ['Musical intelligence: sensitivity to pitch, rhythm and tone; composers and singers'],
+    ['Bodily-kinaesthetic intelligence: skilful use of the body and hands; dancers, athletes and surgeons'],
+    ['Interpersonal intelligence: understanding other people’s moods, motives and intentions; teachers, leaders and counsellors'],
+    ['Intrapersonal intelligence: understanding one’s own feelings, strengths and goals'],
+    ['Naturalistic intelligence: recognising and classifying plants, animals and natural patterns; added in the 1990s'],
+    ['Existential intelligence (a candidate): sensitivity to deep questions about life, death and meaning; Gardner has not formally added it to the list'],
+  ]),
+];
