@@ -1,6 +1,6 @@
 # UtilityKit
 
-**Free, fast, private converters & calculators: one static site, 1,756 tools across 32 subjects, works offline.**
+**Free, fast, private converters & calculators: one static site, 1,750+ tools across 32+ subjects, works offline.**
 
 🔗 **GitHub Pages URL (after deployment):** https://dharaneishvc.github.io/utilitykit/
 
@@ -74,7 +74,7 @@ Only needed if you change tools or want to run the checks:
 ```bash
 npm install                        # ESLint and Playwright (creates node_modules/)
 npx playwright install chromium    # one-time browser download for the E2E tests
-npm run gen                        # after adding or editing any tool in site/src/tools/
+npm run gen                        # after changing site files, including HTML or tool definitions
 npm run check                      # lint + unit tests (fast)
 npm run test:e2e                   # browser tests (desktop and mobile)
 ```
@@ -93,7 +93,7 @@ npm run test:e2e                   # browser tests (desktop and mobile)
 | `npm test` | Unit + E2E |
 | `npm run check` | Lint + unit (fast pre-commit check) |
 | `npm run stats` | Tool counts per category |
-| `npm run gen` | Regenerate the compact catalogue, the search keyword file and the service-worker precache/version after tool changes |
+| `npm run gen` | Regenerate the compact catalogue, search keywords and service-worker precache/version after changes in `site/` |
 | `npm run build` | Write the deployable site to `dist/`: `site/` plus a static HTML page per tool and subject and a full sitemap (the Pages workflow runs this) |
 | `npm run assets` | Render favicon, PWA icons, social preview and install screenshots (Playwright Chromium required) |
 
